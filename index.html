@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Digital Time Capsule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Digital Time Capsule</h1>
+
+        <!-- ✅ Save Capsule Section -->
+        <div class="card">
+            <textarea 
+                id="message" 
+                placeholder="Write your message..."
+            ></textarea>
+
+            <br>
+
+            <input type="date" id="date">
+
+            <br>
+
+            <button onclick="saveCapsule()">
+                Save Capsule
+            </button>
+        </div>
+
+        <hr>
+
+        <!-- ✅ Open Capsule Section -->
+        <div class="card">
+            <input 
+                type="number" 
+                id="index" 
+                placeholder="Enter Capsule Index"
+            >
+
+            <button onclick="openCapsule()">
+                Open Capsule
+            </button>
+        </div>
+
+        <!-- ✅ Output Message -->
+        <h2 id="output"></h2>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
